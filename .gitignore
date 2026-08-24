@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+.pytest_cache/
+
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars

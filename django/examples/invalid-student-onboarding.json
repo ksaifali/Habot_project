@@ -1,0 +1,15 @@
+{
+  "external_reference": "student 1",
+  "first_name": "",
+  "last_name": "Rao123",
+  "date_of_birth": "2025-01-15",
+  "parent_or_guardian_name": "Mira Rao",
+  "parent_or_guardian_email": "not-an-email",
+  "parent_or_guardian_phone": "9876543210",
+  "learning_support_required": "yes",
+  "diagnosed_learning_difficulty": true,
+  "diagnosis_details": "",
+  "consent_to_data_processing": false,
+  "consent_to_contact": "no",
+  "emergency_contact_available": true
+}
