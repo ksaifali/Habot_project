@@ -1,5 +1,5 @@
 resource "google_storage_bucket" "d0_raw_landing" {
-  name                        = var.raw_bucket_name
+  name= var.raw_bucket_name
   project                     = var.project_id
   location                    = var.region
   storage_class               = "STANDARD"
